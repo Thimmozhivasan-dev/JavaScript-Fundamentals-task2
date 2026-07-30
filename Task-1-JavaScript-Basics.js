@@ -99,8 +99,8 @@ console.log(true || false);
 console.log(!true);
 
 // Ternary Operator
-let age = 20;
-let result = age >= 18 ? "Adult" : "Minor";
+let age2 = 20;
+let result = age2 >= 18 ? "Adult" : "Minor";
 console.log(result);
 
 
@@ -358,3 +358,67 @@ if (username === "admin" && password === "1234") {
 let units = 120;
 let bill = units * 5;
 console.log("Electricity Bill:", bill);
+
+
+let a=10;
+let b= string(a);
+
+let a="10";
+let b= a;
+
+
+
+
+console.log("========== STUDENT GRADE CALCULATOR ==========");
+
+// Student Details
+let studentName = "Alex";
+
+// Marks
+let tamil = 85;
+let english = 78;
+let maths = 92;
+let science = 88;
+let social = 80;
+
+// Total
+let total = tamil + english + maths + science + social;
+
+// Average
+let average = total / 5;
+
+// Grade
+let grade;
+
+if (average >= 90) {
+    grade = "A+";
+}
+else if (average >= 80) {
+    grade = "A";
+}
+else if (average >= 70) {
+    grade = "B";
+}
+else if (average >= 60) {
+    grade = "C";
+}
+else if (average >= 50) {
+    grade = "D";
+}
+else {
+    grade = "Fail";
+}
+
+// Display Result
+console.log("Student Name :", studentName);
+console.log("-------------------------------");
+console.log("Tamil    :", tamil);
+console.log("English  :", english);
+console.log("Maths    :", maths);
+console.log("Science  :", science);
+console.log("Social   :", social);
+
+console.log("-------------------------------");
+console.log("Total    :", total);
+console.log("Average  :", average);
+console.log("Grade    :", grade);

@@ -287,3 +287,21 @@ let average =
     database.length;
 
 console.log("Average Marks:", average);
+
+//without using flat method
+
+const arr = [1, [2, 3], [4]];
+
+const result = [];
+
+arr.forEach(item => {
+
+    if (Array.isArray(item)) {
+        result.push(...item);
+    } else {
+        result.push(item);
+    }
+
+});
+
+console.log(result);

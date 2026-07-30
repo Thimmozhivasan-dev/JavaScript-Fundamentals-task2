@@ -253,6 +253,7 @@ login("admin", "1234")
 .then(message => console.log(message))
 .catch(error => console.log(error));
 
+
 // Weather App Simulation
 
 

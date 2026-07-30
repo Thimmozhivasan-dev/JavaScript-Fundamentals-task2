@@ -61,7 +61,7 @@ const sayHello = () => {
     console.log("Hello JavaScript");
 };
 
-sayHello();
+ sayHello();
 
 const areaOfRectangle = (length, width) => length * width;
 
@@ -281,3 +281,66 @@ function shoppingBill(...prices) {
 }
 
 shoppingBill(250, 450, 150, 600);
+
+
+
+console.log("\n========== TOTAL MARKS ==========");
+
+function totalMarks(...marks) {
+
+    let total = 0;
+
+    for (let mark of marks) {
+        total += mark;
+    }
+
+    return total;
+}
+
+console.log("Total :", totalMarks(90, 80, 95, 70, 88));
+
+
+
+
+console.log("\n========== CALLBACK FUNCTION ==========");
+
+function calculate(a, b, callback) {
+
+    let result = callback(a, b);
+
+    console.log("Result :", result);
+
+}
+
+function add(a, b) {
+    return a + b;
+}
+
+function multiply(a, b) {
+    return a * b;
+}
+
+calculate(10, 20, add);
+
+calculate(10, 20, multiply);
+
+//Employee salary
+
+console.log("\n========== EMPLOYEE SALARY ==========");
+
+function calculateSalary(name, basicSalary) {
+
+    let hra = basicSalary * 0.20;
+    let bonus = basicSalary * 0.10;
+
+    let totalSalary = basicSalary + hra + bonus;
+
+    console.log("Employee :", name);
+    console.log("Basic Salary :", basicSalary);
+    console.log("Total Salary :", totalSalary);
+
+}
+
+calculateSalary("John", 50000);
+
+calculateSalary("Alex", 70000);
